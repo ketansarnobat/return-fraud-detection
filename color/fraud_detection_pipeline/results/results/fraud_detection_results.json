@@ -1,0 +1,575 @@
+[
+  {
+    "product_id": "product_001",
+    "overall_similarity": 0.5919096334925237,
+    "angle_similarities": {
+      "top": 0.6723930835723877,
+      "bottom": 0.5030527114868164,
+      "left": 0.6723930835723877,
+      "front": 0.36164599657058716,
+      "back": 0.7687885761260986
+    },
+    "fraud_status": "genuine",
+    "confidence": 0.09313251887227475,
+    "flagged_angles": [
+      "front"
+    ]
+  },
+  {
+    "product_id": "product_002",
+    "overall_similarity": 0.6652041538706366,
+    "angle_similarities": {
+      "top": 0.5800462961196899,
+      "bottom": 0.6852494478225708,
+      "left": 0.5800462961196899,
+      "front": 0.7604708671569824,
+      "back": 0.688066303730011
+    },
+    "fraud_status": "genuine",
+    "confidence": 0.2560092308236368,
+    "flagged_angles": []
+  },
+  {
+    "product_id": "product_003",
+    "overall_similarity": 0.5914149919770798,
+    "angle_similarities": {
+      "top": 0.41876015067100525,
+      "bottom": 0.6376936435699463,
+      "left": 0.41876015067100525,
+      "front": 0.6435840129852295,
+      "back": 0.7740505933761597
+    },
+    "fraud_status": "genuine",
+    "confidence": 0.09203331550462171,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_004",
+    "overall_similarity": 0.49661144544911945,
+    "angle_similarities": {
+      "top": 0.5938330888748169,
+      "left": 0.5938330888748169,
+      "front": 0.4565925598144531,
+      "back": 0.3826960623264313
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.006777109101761103,
+    "flagged_angles": [
+      "front",
+      "back"
+    ]
+  },
+  {
+    "product_id": "product_005",
+    "overall_similarity": 0.4702140203742094,
+    "angle_similarities": {
+      "top": 0.5370694398880005,
+      "left": 0.5370694398880005,
+      "front": 0.36139562726020813,
+      "back": 0.4731779992580414
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.05957195925158121,
+    "flagged_angles": [
+      "front",
+      "back"
+    ]
+  },
+  {
+    "product_id": "product_006",
+    "overall_similarity": 0.5753691321195559,
+    "angle_similarities": {
+      "top": 0.5914024710655212,
+      "left": 0.5914024710655212,
+      "front": 0.602187991142273,
+      "back": 0.5231641530990601
+    },
+    "fraud_status": "genuine",
+    "confidence": 0.05637584915456851,
+    "flagged_angles": []
+  },
+  {
+    "product_id": "product_007",
+    "overall_similarity": 0.5366293718648512,
+    "angle_similarities": {
+      "top": 0.7018864154815674,
+      "left": 0.7018864154815674,
+      "front": 0.3015594482421875,
+      "back": 0.5100423097610474
+    },
+    "fraud_status": "suspicious",
+    "confidence": 0.7325874372970225,
+    "flagged_angles": [
+      "front"
+    ]
+  },
+  {
+    "product_id": "product_008",
+    "overall_similarity": 0.5147076845169067,
+    "angle_similarities": {
+      "top": 0.5147076845169067,
+      "left": 0.5147076845169067
+    },
+    "fraud_status": "suspicious",
+    "confidence": 0.2941536903381345,
+    "flagged_angles": []
+  },
+  {
+    "product_id": "product_009",
+    "overall_similarity": 0.4793057143688202,
+    "angle_similarities": {
+      "top": 0.4793057143688202,
+      "left": 0.4793057143688202
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.04138857126235962,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_010",
+    "overall_similarity": 0.5262011289596558,
+    "angle_similarities": {
+      "top": 0.5262011289596558,
+      "left": 0.5262011289596558
+    },
+    "fraud_status": "suspicious",
+    "confidence": 0.5240225791931148,
+    "flagged_angles": []
+  },
+  {
+    "product_id": "product_011",
+    "overall_similarity": 0.36378985643386846,
+    "angle_similarities": {
+      "top": 0.3637898564338684,
+      "left": 0.3637898564338684
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.2724202871322631,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_012",
+    "overall_similarity": 0.287270724773407,
+    "angle_similarities": {
+      "top": 0.287270724773407,
+      "left": 0.287270724773407
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.42545855045318604,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_013",
+    "overall_similarity": 0.35800039768218994,
+    "angle_similarities": {
+      "top": 0.35800039768218994,
+      "left": 0.35800039768218994
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.2839992046356201,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_014",
+    "overall_similarity": 0.45759740471839905,
+    "angle_similarities": {
+      "top": 0.45759740471839905,
+      "left": 0.45759740471839905
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.0848051905632019,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_015",
+    "overall_similarity": 0.36366617679595953,
+    "angle_similarities": {
+      "top": 0.3636661767959595,
+      "left": 0.3636661767959595
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.27266764640808094,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_016",
+    "overall_similarity": 0.4143538177013398,
+    "angle_similarities": {
+      "top": 0.4143538177013397,
+      "left": 0.4143538177013397
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.17129236459732045,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_017",
+    "overall_similarity": 0.40649050474166876,
+    "angle_similarities": {
+      "top": 0.4064905047416687,
+      "left": 0.4064905047416687
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.1870189905166625,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_018",
+    "overall_similarity": 0.33645546436309814,
+    "angle_similarities": {
+      "top": 0.33645546436309814,
+      "left": 0.33645546436309814
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.3270890712738037,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_019",
+    "overall_similarity": 0.46384614706039434,
+    "angle_similarities": {
+      "top": 0.4638461470603943,
+      "left": 0.4638461470603943
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.07230770587921131,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_020",
+    "overall_similarity": 0.6847290992736818,
+    "angle_similarities": {
+      "top": 0.6847290992736816,
+      "left": 0.6847290992736816
+    },
+    "fraud_status": "genuine",
+    "confidence": 0.2993979983859594,
+    "flagged_angles": []
+  },
+  {
+    "product_id": "product_021",
+    "overall_similarity": 0.3797370791435242,
+    "angle_similarities": {
+      "top": 0.37973707914352417,
+      "left": 0.37973707914352417
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.24052584171295155,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_022",
+    "overall_similarity": 0.39421540498733526,
+    "angle_similarities": {
+      "top": 0.3942154049873352,
+      "left": 0.3942154049873352
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.21156919002532948,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_023",
+    "overall_similarity": 0.5861411094665527,
+    "angle_similarities": {
+      "top": 0.5861411094665527,
+      "left": 0.5861411094665527
+    },
+    "fraud_status": "genuine",
+    "confidence": 0.08031357659233931,
+    "flagged_angles": []
+  },
+  {
+    "product_id": "product_024",
+    "overall_similarity": 0.5760420560836792,
+    "angle_similarities": {
+      "top": 0.5760420560836792,
+      "left": 0.5760420560836792
+    },
+    "fraud_status": "genuine",
+    "confidence": 0.057871235741509236,
+    "flagged_angles": []
+  },
+  {
+    "product_id": "product_025",
+    "overall_similarity": 0.3332625031471253,
+    "angle_similarities": {
+      "top": 0.33326250314712524,
+      "left": 0.33326250314712524
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.3334749937057494,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_026",
+    "overall_similarity": 0.24641790986061096,
+    "angle_similarities": {
+      "top": 0.24641790986061096,
+      "left": 0.24641790986061096
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.5071641802787781,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_027",
+    "overall_similarity": 0.33009749650955206,
+    "angle_similarities": {
+      "top": 0.330097496509552,
+      "left": 0.330097496509552
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.3398050069808959,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_028",
+    "overall_similarity": 0.3640623092651368,
+    "angle_similarities": {
+      "top": 0.3640623092651367,
+      "left": 0.3640623092651367
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.27187538146972645,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_029",
+    "overall_similarity": 0.3853007555007935,
+    "angle_similarities": {
+      "top": 0.38530075550079346,
+      "left": 0.38530075550079346
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.22939848899841297,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_030",
+    "overall_similarity": 0.34504908323287964,
+    "angle_similarities": {
+      "top": 0.34504908323287964,
+      "left": 0.34504908323287964
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.3099018335342407,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_031",
+    "overall_similarity": 0.5253192186355592,
+    "angle_similarities": {
+      "top": 0.5253192186355591,
+      "left": 0.5253192186355591
+    },
+    "fraud_status": "suspicious",
+    "confidence": 0.5063843727111834,
+    "flagged_angles": []
+  },
+  {
+    "product_id": "product_032",
+    "overall_similarity": 0.35266256332397466,
+    "angle_similarities": {
+      "top": 0.3526625633239746,
+      "left": 0.3526625633239746
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.29467487335205067,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_033",
+    "overall_similarity": 0.522262454032898,
+    "angle_similarities": {
+      "top": 0.522262454032898,
+      "left": 0.522262454032898
+    },
+    "fraud_status": "suspicious",
+    "confidence": 0.4452490806579586,
+    "flagged_angles": []
+  },
+  {
+    "product_id": "product_034",
+    "overall_similarity": 0.19780011475086212,
+    "angle_similarities": {
+      "top": 0.19780011475086212,
+      "left": 0.19780011475086212
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.6043997704982758,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_035",
+    "overall_similarity": 0.1832683235406876,
+    "angle_similarities": {
+      "top": 0.18326832354068756,
+      "left": 0.18326832354068756
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.6334633529186249,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_036",
+    "overall_similarity": 0.20444031059741977,
+    "angle_similarities": {
+      "top": 0.20444031059741974,
+      "left": 0.20444031059741974
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.5911193788051605,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_037",
+    "overall_similarity": 0.09240376949310304,
+    "angle_similarities": {
+      "top": 0.09240376949310303,
+      "left": 0.09240376949310303
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.815192461013794,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_038",
+    "overall_similarity": 0.30446586012840277,
+    "angle_similarities": {
+      "top": 0.3044658601284027,
+      "left": 0.3044658601284027
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.39106827974319447,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_039",
+    "overall_similarity": 0.5064660310745239,
+    "angle_similarities": {
+      "top": 0.5064660310745239,
+      "left": 0.5064660310745239
+    },
+    "fraud_status": "suspicious",
+    "confidence": 0.1293206214904784,
+    "flagged_angles": []
+  },
+  {
+    "product_id": "product_040",
+    "overall_similarity": 0.27159205079078674,
+    "angle_similarities": {
+      "top": 0.27159205079078674,
+      "left": 0.27159205079078674
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.4568158984184265,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_041",
+    "overall_similarity": 0.4498845338821411,
+    "angle_similarities": {
+      "top": 0.4498845338821411,
+      "left": 0.4498845338821411
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.10023093223571777,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  },
+  {
+    "product_id": "product_042",
+    "overall_similarity": 0.358268290758133,
+    "angle_similarities": {
+      "top": 0.35826829075813293,
+      "left": 0.35826829075813293
+    },
+    "fraud_status": "fraudulent",
+    "confidence": 0.283463418483734,
+    "flagged_angles": [
+      "top",
+      "left"
+    ]
+  }
+]

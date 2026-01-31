@@ -1,0 +1,16 @@
+{
+  "product_id": "test_productmnj",
+  "overall_similarity": 0.7163798549482898,
+  "angle_similarities": {
+    "top": 0.746835470199585,
+    "bottom": 0.8770413398742676,
+    "front": 0.7856931686401367,
+    "back": 0.6040788292884827,
+    "left": 0.7300971150398254,
+    "right": 0.5476272106170654
+  },
+  "fraud_status": "genuine",
+  "confidence": 0.36973301099619954,
+  "flagged_angles": [],
+  "timestamp": "2026-01-28T21:16:44.988642"
+}

@@ -1,0 +1,58 @@
+# Fraud Detection Pipeline Configuration
+
+# Model Configuration
+model:
+  name: "dinov2_vitb14"  # dinov2_vits14, dinov2_vitb14, dinov2_vitl14, dinov2_vitg14
+  pretrained: true
+  feature_dim: 768  # Output feature dimension for vitb14
+
+# Data Configuration
+data:
+  dataset_root: "c:/Users/Hp/OneDrive/Desktop/dataset main/ve2dataset/fraud_detection_dataset"
+  delivery_dir: "delivery"
+  return_dir: "return"
+  image_extensions: [".png", ".jpg", ".jpeg"]
+  angles: ["top", "bottom", "left", "right", "front", "back"]
+
+# Processing Configuration
+processing:
+  image_size: 518  # DINOv2 optimal size
+  normalize: true
+  mean: [0.485, 0.456, 0.406]  # ImageNet normalization
+  std: [0.229, 0.224, 0.225]
+
+# Similarity Thresholds
+thresholds:
+  fraud_detection: 0.50  # Cosine similarity threshold below which product is flagged as fraud
+  warning_threshold: 0.55  # Intermediate threshold for review
+  confidence_threshold: 0.85  # High confidence threshold
+
+# Comparison Configuration
+comparison:
+  metric: "cosine"  # cosine or euclidean
+  aggregate_method: "mean"  # mean, min, max
+  angle_weights: {
+    "top": 0.1,
+    "bottom": 0.1,
+    "left": 0.1,
+    "right": 0.1,
+    "front": 0.1,
+    "back": 0.5
+  }
+
+# Output Configuration
+output:
+  results_dir: "./results"
+  save_features: true
+  save_visualizations: true
+  log_level: "INFO"
+
+# GPU Configuration
+device:
+  use_gpu: false  # Set to false for CPU-only systems, true for GPU
+  gpu_device: 0  # GPU device index, 0 for first GPU
+
+# Batch Processing
+batch:
+  batch_size: 32
+  num_workers: 4
